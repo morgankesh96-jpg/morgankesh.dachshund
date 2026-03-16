@@ -1,0 +1,274 @@
+
+Morgan Kesh <morgankesh96@gmail.com>
+2:21 PM (0 minutes ago)
+to inchigo.barry
+
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Morgan Kesh Dachshund Puppies | Available Puppies</title>
+
+<style>
+
+body{
+font-family: Arial, Helvetica, sans-serif;
+background:#f5f5f5;
+margin:0;
+}
+
+header{
+background:#222;
+color:white;
+padding:30px;
+text-align:center;
+font-size:32px;
+font-weight:bold;
+}
+
+nav{
+background:#444;
+padding:15px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:20px;
+text-decoration:none;
+font-size:18px;
+}
+
+.container{
+width:90%;
+margin:auto;
+}
+
+.title{
+text-align:center;
+margin-top:40px;
+font-size:34px;
+}
+
+.puppy-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(350px,1fr));
+gap:35px;
+margin-top:40px;
+}
+
+.puppy-card{
+background:white;
+border-radius:12px;
+box-shadow:0 6px 18px rgba(0,0,0,0.15);
+overflow:hidden;
+}
+
+.puppy-card img{
+width:100%;
+height:260px;
+object-fit:cover;
+}
+
+.card-body{
+padding:20px;
+}
+
+.card-body h2{
+margin-top:0;
+}
+
+.info{
+line-height:1.6;
+margin-top:10px;
+}
+
+.price{
+color:#c1121f;
+font-size:24px;
+font-weight:bold;
+margin-top:10px;
+}
+
+button{
+background:#c1121f;
+color:white;
+border:none;
+padding:12px 20px;
+margin-top:15px;
+cursor:pointer;
+border-radius:6px;
+font-size:16px;
+}
+
+button:hover{
+background:#a30e19;
+}
+
+.add-section{
+background:white;
+padding:40px;
+margin-top:60px;
+text-align:center;
+}
+
+input{
+padding:12px;
+margin:10px;
+width:220px;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+.payment{
+background:white;
+padding:40px;
+margin-top:60px;
+text-align:center;
+}
+
+.contact{
+background:#222;
+color:white;
+padding:40px;
+text-align:center;
+margin-top:40px;
+}
+
+.contact a{
+color:#ffb703;
+text-decoration:none;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+Morgan Kesh Dachshund Puppies
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Available Puppies</a>
+<a href="#">Health Guarantee</a>
+<a href="#">Contact</a>
+</nav>
+
+<div class="container">
+
+<h1 class="title">Available Dachshund Puppies</h1>
+
+<div class="puppy-grid" id="puppyList">
+
+<div class="puppy-card">
+
+<img src="https://images.unsplash.com/photo-1518717758536-85ae29035b6d">
+
+<div class="card-body">
+
+<h2>Rocky</h2>
+
+<div class="info">
+Age: 9 Weeks<br>
+Sex: Male<br>
+Vaccinated: Yes<br>
+Breed: Mini Dachshund
+</div>
+
+<p class="price">$850</p>
+
+<button>Reserve This Puppy</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+<div class="add-section">
+
+<h2>Add New Dachshund Puppy</h2>
+
+<input type="text" id="name" placeholder="Puppy Name">
+<input type="text" id="age" placeholder="Age">
+<input type="text" id="sex" placeholder="Sex">
+<input type="text" id="price" placeholder="Price">
+<input type="text" id="image" placeholder="Image URL">
+
+<br>
+
+<button onclick="addPuppy()">Post Puppy</button>
+
+</div>
+
+
+<div class="payment">
+
+<h2>Payment Options</h2>
+
+<p>
+PayPal • Cash App • Zelle • Venmo • Square
+</p>
+
+</div>
+
+<div class="contact">
+
+<h2>Contact Morgan Kesh Dachshund Puppies</h2>
+
+Email: <a href="mailto:morgankesh96@gmail.com">morgankesh96@gmail.com</a><br><br>
+
+Facebook: Morgan Kesh
+
+</div>
+
+
+<script>
+
+function addPuppy(){
+
+var name = document.getElementById("name").value;
+var age = document.getElementById("age").value;
+var sex = document.getElementById("sex").value;
+var price = document.getElementById("price").value;
+var image = document.getElementById("image").value;
+
+var puppy = `
+<div class="puppy-card">
+
+<img src="${image}">
+
+<div class="card-body">
+
+<h2>${name}</h2>
+
+<div class="info">
+Age: ${age}<br>
+Sex: ${sex}<br>
+Vaccinated: Yes<br>
+Breed: Dachshund
+</div>
+
+<p class="price">${price}</p>
+
+<button>Reserve This Puppy</button>
+
+</div>
+
+</div>
+`;
+
+document.getElementById("puppyList").innerHTML += puppy;
+
+}
+
+</script>
+
+</body>
+</html>
